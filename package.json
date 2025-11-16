@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "cloudmersive-fraud-detection-api-client": "file:client"
+  }
+}
